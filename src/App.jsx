@@ -1,0 +1,22 @@
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
+import ScrollToTop from './components/ScrollToTop'
+import Home from '@/pages/Home'
+import Catalog from '@/pages/Catalog'
+import Rankings from '@/pages/Rankings'
+import PageNotFound from './lib/PageNotFound'
+
+function App() {
+  return (
+    <Router>
+      <ScrollToTop />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/catalog" element={<Catalog />} />
+        <Route path="/rankings" element={<Rankings />} />
+        <Route path="*" element={<PageNotFound />} />
+      </Routes>
+    </Router>
+  )
+}
+
+export default App

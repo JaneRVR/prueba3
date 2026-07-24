@@ -1,0 +1,9 @@
+import React from "react";
+import { ArrowUpRight } from "lucide-react";
+import SectionHeading from "@/components/ui/SectionHeading";
+
+export default function AboutUs() {
+  return (
+    <section id="about" className="scroll-mt-28 px-6 py-24 lg:px-12 lg:py-36"><div className="mx-auto grid max-w-[120rem] items-center gap-12 lg:grid-cols-2 lg:gap-20">          <div className="relative overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#0047FF]/5 to-[#8B5CF6]/5 aspect-[4/3] flex items-center justify-center"><div className="text-center p-8"><p className="text-6xl mb-4">🎮</p><p className="text-lg font-semibold text-black/60">Titanium Agency</p></div><div className="absolute bottom-5 left-5 rounded-2xl border border-white/50 bg-white/75 p-4 backdrop-blur-xl"><p className="text-sm font-bold uppercase tracking-[0.18em] text-black/45">Built with purpose</p><p className="mt-1 text-lg font-semibold">Elevate your game.</p></div></div><div><SectionHeading eyebrow="Why Aether" title="Automation should make support feel more human." body="We’re a small team of designers, engineers, and customer advocates building AI that respects the knowledge, voice, and trust each brand has earned." /><p className="mt-6 text-lg leading-8 text-black/60">Our mission is simple: remove repetitive work while giving every visitor a thoughtful, truthful answer. Not generic automation—tailored intelligence that helps people move forward.</p><a href="mailto:hello@aether.ai" className="mt-8 inline-flex items-center gap-2 font-semibold text-[#0047FF] hover:gap-3 focus-visible:ring-2 focus-visible:ring-[#0047FF]">Meet the team <ArrowUpRight size={19} /></a></div></div></section>
+  );
+}
